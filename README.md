@@ -298,6 +298,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [0231-power-of-two](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0231-power-of-two/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0338-counting-bits/) | Easy |
+| [0461-hamming-distance](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0461-hamming-distance/) | Easy |
 | [0645-set-mismatch](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0645-set-mismatch/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
