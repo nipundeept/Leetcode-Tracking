@@ -80,6 +80,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [1260-shift-2d-grid](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1260-shift-2d-grid/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -300,6 +301,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [0338-counting-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0338-counting-bits/) | Easy |
 | [0461-hamming-distance](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0461-hamming-distance/) | Easy |
 | [0645-set-mismatch](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0645-set-mismatch/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -569,6 +571,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [0692-top-k-frequent-words](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0692-top-k-frequent-words/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3843-first-element-with-unique-frequency/) | Medium |
@@ -606,6 +609,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [0645-set-mismatch](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/nipundeept/Leetcode-Tracking/tree/main/0692-top-k-frequent-words/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
