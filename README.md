@@ -426,6 +426,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [2396-strictly-palindromic-number](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2697-lexicographically-smallest-palindrome](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -484,6 +485,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [3498-reverse-degree-of-a-string](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3798-largest-even-number](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3798-largest-even-number/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
