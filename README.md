@@ -93,6 +93,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [1944-number-of-visible-people-in-a-queue](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -165,6 +166,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [1248-count-number-of-nice-subarrays](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -477,6 +479,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2409-count-days-spent-together](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2409-count-days-spent-together/) | Easy |
 | [2697-lexicographically-smallest-palindrome](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
@@ -578,6 +581,7 @@ The solutions in this repository are automatically synchronised immediately afte
 | [1189-maximum-number-of-balloons](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nipundeept/Leetcode-Tracking/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/nipundeept/Leetcode-Tracking/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/nipundeept/Leetcode-Tracking/tree/main/3843-first-element-with-unique-frequency/) | Medium |
