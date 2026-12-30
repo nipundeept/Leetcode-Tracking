@@ -11,7 +11,8 @@ public:
                 distinct[i] = false;
                 distinct[map[arr[i]]] = false;
             }
-            map.insert({arr[i], i});
+            else
+            map[arr[i]] = i;
         }
 
         int i = k; string result;
